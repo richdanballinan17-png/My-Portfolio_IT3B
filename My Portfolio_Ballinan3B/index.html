@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Personal Portfolio | Creative Developer</title>
+    <meta name="description" content="A premium minimalist portfolio showcasing creative web development projects.">
+    <link rel="stylesheet" href="style.css">
+    <!-- Google Fonts: Outfit -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <!-- Lucide Icons (CDN) -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+</head>
+
+<body class="dark-mode">
+    <header id="header">
+        <nav class="container">
+            <div class="logo">Mc Richdan Ballinan</span></div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+            <div class="actions">
+                <button id="theme-toggle" aria-label="Toggle Theme">
+                    <i data-lucide="sun" class="sun-icon"></i>
+                    <i data-lucide="moon" class="moon-icon"></i>
+                </button>
+                <div class="menu-toggle" id="mobile-menu">
+                    <i data-lucide="menu"></i>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section id="home" class="hero section">
+            <div class="container hero-content">
+                <div class="hero-text reveal">
+                    <h1 class="gradient-text">Creating Digital Experiences That Matter</h1>
+                    <p class="subtitle">I'm a passionate developer focused on building beautiful, functional, and
+                        user-centric web applications.</p>
+                    <div class="cta-group">
+                        <a href="#projects" class="btn btn-primary">View My Work</a>
+                        <a href="#contact" class="btn btn-secondary">Get In Touch</a>
+                    </div>
+                </div>
+                <div class="hero-image reveal">
+                    <div class="image-wrapper">
+                        <img src="c:\Users\Acer\Downloads\3f5bca02-58a8-4e80-a658-0aa6c0c4d9d9.jpg"
+                            alt="Creative Illustration" id="hero-img">
+                    </div>
+                </div>
+            </div>
+            <div class="scroll-indicator">
+                <div class="mouse"></div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section id="about" class="section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2>About Me</h2>
+                    <div class="line"></div>
+                </div>
+                <div class="about-grid reveal">
+                    <div class="about-text">
+                        <p>Hello! I'm a creative developer based in your city. I love turning complex problems into
+                            simple, beautiful, and intuitive designs.</p>
+                        <p>My journey in tech started with a curiosity for how things work on the web, which led me to
+                            dive deep into front-end development and UX design.</p>
+                        <div class="skills-tags">
+                            <span class="tag">HTML5</span>
+                            <span class="tag">CSS3</span>
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">Responsive Design</span>
+                            <span class="tag">UI/UX</span>
+                            <span class="tag">Web Performance</span>
+                        </div>
+                    </div>
+                    <div class="about-stats">
+                        <div class="stat-card">
+                            <h3>5+</h3>
+                            <img src="c:\Users\Acer\Downloads\44124298-1206-48aa-9b1b-1a611a2ddb44.jpg"
+                                alt="Year of Experience">
+                            <p>Years Experience</p>
+                        </div>
+                        <div class="stat-card">
+                            <h3>50+</h3>
+                            <img src="c:\Users\Acer\Downloads\73e80630-48dc-4865-b469-4c23c5cfe9aa.jpg"
+                                alt="Project Done">
+                            <p>Projects Done</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section bg-alt">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2>Selected Projects</h2>
+                    <div class="line"></div>
+                </div>
+                <div class="projects-grid">
+                    <div class="project-card reveal">
+                        <div class="project-image">
+                            <img src="c:\Users\Acer\Downloads\3d9eebe8-3046-4ac6-bc5c-f05e5dc572ff.jpg"
+                                alt="Project One">
+                        </div>
+                        <div class="project-info">
+                            <h3>Modern E-commerce</h3>
+                            <p>A high-performance shopping platform with a focus on minimalist design.</p>
+                            <a href="#" class="project-link">View Project <i data-lucide="arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-card reveal" style="transition-delay: 0.1s;">
+                        <div class="project-image">
+                            <img src="c:\Users\Acer\Downloads\f03b81ed-defb-4f5b-9b8e-9ad1052f893e.jpg"
+                                alt="Project Two">
+                        </div>
+                        <div class="project-info">
+                            <h3>SaaS Dashboard</h3>
+                            <p>A data-driven interface designed for clarity and efficiency.</p>
+                            <a href="#" class="project-link">View Project <i data-lucide="arrow-right"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-card reveal" style="transition-delay: 0.2s;">
+                        <div class="project-image">
+                            <img src="c:\Users\Acer\Downloads\6c6c68bf-ad61-4af6-907d-84c5c268f292.jpg"
+                                alt="Project Three">
+                        </div>
+                        <div class="project-info">
+                            <h3>Creative Studio</h3>
+                            <p>A portfolio site for a design agency featuring smooth transitions.</p>
+                            <a href="#" class="project-link">View Project <i data-lucide="arrow-right"></i></a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <div class="container">
+                <div class="section-header reveal">
+                    <h2>Let's Work and Build Together</h2>
+                    <div class="line"></div>
+                </div>
+                <div class="contact-wrapper reveal">
+                    <div class="contact-info">
+                        <h3>Interested in a project?</h3>
+                        <p>I'm always open to discussing new projects, creative ideas or opportunities to be part of
+                            your visions.</p>
+                        <ul class="contact-list">
+                            <li><i data-lucide="mail"></i> McBallinan@gmail.com</li>
+                            <li><i data-lucide="map-pin"></i> Iguig, Cagayan, Philippines</li>
+                        </ul>
+                    </div>
+                    <form class="contact-form" id="contact-form">
+                        <div class="form-group">
+                            <input type="text" placeholder="Your Name" required>
+                        </div>
+                        <div class="form-group">
+                            <input type="email" placeholder="Your Email" required>
+                        </div>
+                        <div class="form-group">
+                            <textarea placeholder="Your Message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary">Send Message</button>
+                    </form>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; 2026 Mc Richdan Ballinan. All rights reserved.</p>
+            <div class="social-links">
+                <a href="#" aria-label="GitHub"><i data-lucide="github"></i></a>
+                <a href="#" aria-label="Twitter"><i data-lucide="twitter"></i></a>
+                <a href="#" aria-label="LinkedIn"><i data-lucide="linkedin"></i></a>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+    <script>
+        // Initialize Lucide icons
+        lucide.createIcons();
+    </script>
+</body>
+
+</html>
